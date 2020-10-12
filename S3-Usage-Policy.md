@@ -55,6 +55,17 @@ We typically use:
   * `s3://s3.us-west-1.wasabisys.com/?bucketName=org-kiwix-hotspot-cardshop-download`
   * `http://org-kiwix-hotspot-cardshop-download.s3.us-west-1.wasabisys.com`
 
+### S3 torrents
+
+In order to secure that image files are downloaded successfully by users we now offer download links as torrent files.
+Creators create a `.torrent` file after creating the `.img` one and upload it aside. We then send the torrent file link instead.
+At the moment, torrents only contain a webseed.
+
+In order to create torrent file and use them for download, one must configure the `download_uri` using the `http+torrent` or `https+torrent` scheme.
+
+```
+http+torrent://org-kiwix-hotspot-cardshop-download.s3.us-west-1.wasabisys.com
+```
 
 ## Configuring workers
 
