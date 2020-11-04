@@ -115,8 +115,9 @@ Those are appended to `s3://` warehouse URLs while uploading.
       "Condition": {
         "NotIpAddress": {
           "aws:SourceIp": [
-            "86.207.127.70",
-            "195.154.81.22"
+            "197.155.137.102",
+            "195.154.81.22",
+            "62.220.153.85/24"
           ]
         }
       }
